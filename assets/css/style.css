@@ -1,0 +1,46 @@
+body {
+    background: #f5f7fb;
+}
+
+.summary-box {
+    background: #ffffff;
+    border: 1px solid #e6e9ef;
+    border-radius: 8px;
+    padding: 18px;
+    min-height: 96px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 0.125rem 0.35rem rgba(15, 23, 42, 0.06);
+}
+
+.summary-box span {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.summary-box strong {
+    color: #0f172a;
+    font-size: 2rem;
+    line-height: 1.15;
+}
+
+.card {
+    border: 1px solid #e6e9ef;
+    border-radius: 8px;
+}
+
+.table td,
+.table th {
+    white-space: nowrap;
+}
+
+@media (max-width: 576px) {
+    .summary-box {
+        min-height: 84px;
+    }
+
+    .summary-box strong {
+        font-size: 1.6rem;
+    }
+}
